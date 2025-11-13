@@ -1897,7 +1897,7 @@ dependencies = [
  "sp-core",
  "sp-keystore",
  "sp-runtime",
- "strum 0.24.1",
+ "strum 0.26.3",
  "substrate-prometheus-endpoint",
  "substrate-test-runtime-client",
  "thiserror",
