@@ -145,7 +145,7 @@ seed-client = { workspace = true }
 ethabi = { workspace = true }
 substrate-test-runtime-client = { workspace = true }
 tokio = { workspace = true }
-ethereum = { version = "0.14.0", default-features = false }
+ethereum = { version = "0.18.2", default-features = false }
 frame-remote-externalities = { workspace = true }
 sp-externalities  = { workspace = true }
 
