@@ -278,7 +278,7 @@ ethereum-types = { version = "0.14.1", default-features = false }
 doughnut-rs = { version = "0.2.2", default-features = false }
 futures = { version = "0.3.25", default-features = false }
 hex = { version = "0.4.3", default-features= false }
-hex-literal = { version = "0.3.4", default-features = false }
+hex-literal = { version = "0.4.1", default-features = false }
 impl-trait-for-tuples = { version = "0.2.2", default-features = false }
 jsonrpsee = { version = "0.16.3", default-features = false }
 libsecp256k1 = { version = "0.7", default-features = false }
